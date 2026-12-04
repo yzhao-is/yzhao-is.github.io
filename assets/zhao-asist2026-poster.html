@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Sign Before the Record</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,700;1,500&family=Source+Sans+3:wght@400;600;700&family=Noto+Serif+SC:wght@600;900&display=swap">
+<style>
+/* VOICE: scholarly, quiet, confident — a museum case label, not a slide deck.
+   IDEA: an oracle bone laid on a study table, with the one graph 秋 lifted out under a lens.
+   PICTURE: a large carved 秋 glyph whose parts light up in cinnabar when touched.
+   COLOUR and TYPE: bone ground, carbon-ink text, cinnabar accent (cinnabar was rubbed into Shang carvings); Spectral + Source Sans 3 + Noto Serif SC.
+   LAYOUT: one 16:9 poster canvas (scaled to the screen) — message left, glyph centre, cross-check right; stacks on narrow screens. */
+:root{color-scheme:light dark;--bg:light-dark(#efe6d4,#1d1a16);--card:light-dark(#f8f2e6,#28241e);--ink:light-dark(#231c14,#efe6d4);--soft:light-dark(#5c4f40,#c4b7a3);--line:light-dark(#d6c8ae,#433b31);--cin:light-dark(#b2361f,#ef7a5c);--cinbg:light-dark(#f5d9cc,#4a2a20);--sage:light-dark(#3d5a52,#9ec4b8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;margin:0;line-height:1.1;text-wrap:balance}
+.zh{font-family:"Noto Serif SC","Songti SC","SimSun",serif}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--cin);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="fit">
+<main class="stage" id="stage">
+
+<style>
+#fit{width:100%;min-height:100%;display:flex;align-items:flex-start;justify-content:center;overflow:hidden}
+.stage{width:1600px;height:900px;flex:none;transform-origin:top center;display:grid;grid-template-rows:auto 1fr auto;padding:20px 32px 14px;gap:14px;position:relative}
+.top{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;border-bottom:2px solid var(--ink);padding-bottom:12px}
+.top h1{font-size:34px;font-weight:700}
+.top h1 em{font-style:italic;font-weight:500;color:var(--cin)}
+.by{margin-top:6px;color:var(--soft);font-size:16px}
+.by b{color:var(--ink)}
+.conf{text-align:right;font-size:14px;color:var(--soft);line-height:1.35}
+.conf .big{font-family:"Noto Serif SC",serif;font-size:48px;line-height:1;color:var(--cin);font-weight:900;display:block}
+</style>
+<header class="top">
+  <div>
+    <h1>The Sign Before the Record: <em>character formation as a layer of ancient climate information</em> in Chinese oracle-bone script</h1>
+    <p class="by"><b>Yang Zhao (赵阳)</b> · School of Information Sciences, University of Illinois Urbana-Champaign · yangz24@illinois.edu</p>
+  </div>
+  <div class="conf"><span class="big zh" aria-hidden="true">秋</span>Poster · Association for Information<br>Science &amp; Technology Annual Meeting 2026</div>
+</header>
+
+<style>
+.cols{display:grid;grid-template-columns:330px 1fr 360px;gap:22px;min-height:0}
+.col{display:flex;flex-direction:column;gap:12px;min-height:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 15px}
+.card h2{font-size:20px;margin-bottom:5px}
+.card p{margin:0 0 5px;font-size:15px;line-height:1.42}
+.card p:last-child{margin-bottom:0}
+.kick{font-size:13px;color:var(--soft);font-weight:600;margin-bottom:2px}
+.thesis{font-family:Spectral,serif;font-size:19px;line-height:1.28}
+.thesis b{color:var(--cin)}
+.toggle{display:flex;gap:6px;margin:8px 0}
+.toggle button,.chip{border:1.5px solid var(--ink);background:transparent;border-radius:999px;padding:4px 11px;font-size:14px;font-weight:600;min-height:34px}
+.toggle button[aria-pressed=true],.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.ins{font-size:28px;letter-spacing:2px;text-align:center;padding:4px 0 2px;display:flex;justify-content:center;align-items:center;gap:2px}
+.ins span{border-radius:4px;padding:0 3px;transition:background .25s,color .25s}
+.ins .on{background:var(--cinbg);color:var(--cin)}
+.ins svg{width:38px;height:46px;vertical-align:middle}
+.ins svg *{fill:none;stroke:currentColor;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+.gloss{font-size:13.5px!important;color:var(--soft);text-align:center;margin-bottom:6px!important}
+.readout{font-size:14.5px;line-height:1.4;border-left:3px solid var(--cin);padding-left:10px;min-height:82px;margin:0}
+</style>
+<div class="cols">
+<section class="col" aria-label="Argument">
+  <div class="card">
+    <div class="kick">The claim</div>
+    <p class="thesis">Information lives not only in what a record says, but in <b>the shape of the sign</b> that carries it.</p>
+  </div>
+  <div class="card">
+    <h2>Two layers in one inscription</h2>
+    <p>Late Shang diviners at Anyang cut questions about rain, harvest and flood into shell and bone.</p>
+    <div class="toggle" role="group" aria-label="Choose a layer to read">
+      <button id="bMsg" aria-pressed="true">Read the message</button>
+      <button id="bSign" aria-pressed="false">Read the sign</button>
+    </div>
+    <div class="ins zh" aria-label="Inscription: yi hai divined, this autumn, much rain?">
+      <span>乙亥卜</span>，<span>今</span><span id="iQ" title="秋, autumn"><svg viewBox="0 0 240 300" aria-hidden="true"><use href="#gA"/></svg></span><span id="iR" class="on">多雨</span>
+    </div>
+    <p class="gloss">“Divined on day <i>yihai</i>: this autumn, much rain?” — Heji 29908 (cited in Wang, 2017)</p>
+    <p class="readout" id="readout" aria-live="polite"></p>
+  </div>
+  <div class="card">
+    <h2>Why autumn?</h2>
+    <p>We know the graph means autumn from <b>context</b> (“this autumn”, “next autumn”, paired with spring) — not from its picture. So the <b>picture</b> is free to tell us something else: what that autumn was like.</p>
+  </div>
+</section>
+
+<style>
+.lens{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 16px;display:grid;grid-template-columns:300px 1fr;grid-template-rows:auto 1fr auto;gap:8px 20px;min-height:0;height:100%}
+.lens h2{grid-column:1/-1;font-size:23px}
+.lens h2 small{font-family:"Source Sans 3",sans-serif;font-size:14.5px;color:var(--soft);font-weight:400;margin-left:8px}
+.glyphbox{display:flex;flex-direction:column;gap:8px;min-height:0}
+.forms{display:flex;gap:5px;flex-wrap:nowrap}
+.plate{flex:1;background:var(--bg);border-radius:6px;position:relative;display:grid;place-items:center;min-height:0;border:1px solid var(--line)}
+.plate svg{width:100%;height:100%;max-height:430px}
+.plate .part{cursor:pointer;outline:none}
+.plate .part path,.plate .part ellipse{fill:none;stroke:var(--ink);stroke-width:8;stroke-linecap:round;stroke-linejoin:round;transition:stroke .2s,opacity .2s}
+.plate .part .hit{stroke:transparent;stroke-width:28}
+.plate .part:hover :is(path,ellipse):not(.hit),.plate .part:focus-visible :is(path,ellipse):not(.hit){stroke:var(--cin)}
+.plate.sel .part:not(.on) :is(path,ellipse,circle):not(.hit){opacity:.3}
+.plate .part.on :is(path,ellipse):not(.hit){stroke:var(--cin);stroke-width:10}
+.plate .eye{fill:var(--ink)!important;stroke:none!important}
+.plate .lbl{font:700 15px "Source Sans 3",sans-serif;fill:var(--cin);opacity:0;transition:opacity .2s;pointer-events:none}
+.plate .part.on .lbl{opacity:1}
+.src{font-size:13px;color:var(--soft);line-height:1.35}
+.parts{display:flex;gap:6px;flex-wrap:wrap}
+.panel{display:flex;flex-direction:column;gap:8px;min-height:0}
+.ptitle{font-family:Spectral,serif;font-size:20px;font-weight:700}
+.ptitle .zh{color:var(--cin);margin-right:6px}
+.pdesc{font-size:15px;line-height:1.42;margin:2px 0 0}
+.insects{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.ins-b{border:1.5px solid var(--line);background:var(--bg);border-radius:6px;padding:6px 8px;text-align:left;min-height:44px}
+.ins-b b{display:block;font-size:15px;line-height:1.2}
+.ins-b span{font-size:13px;color:var(--soft)}
+.ins-b[aria-pressed=true]{border-color:var(--cin);background:var(--cinbg)}
+.fit{background:var(--bg);border-radius:6px;padding:7px 10px;font-size:14.5px;line-height:1.38;border:1px solid var(--line)}
+.fit .k{font-size:12.5px;font-weight:700;color:var(--soft);display:block;margin-bottom:2px}
+.fitgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px}.fit.wide{grid-column:1/-1;padding:5px 10px}.fit.wide .k{display:inline;margin-right:6px}
+.verdict{grid-column:1/-1;background:var(--ink);color:var(--bg);border-radius:6px;padding:10px 16px;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center}
+.verdict .arrow{font-family:Spectral,serif;font-size:19px;font-weight:700;white-space:nowrap}
+.verdict p{margin:0;font-size:15px;line-height:1.4}
+.verdict b{color:light-dark(#ffb59e,#b2361f)}
+</style>
+<section class="lens" aria-labelledby="lensT">
+  <h2 id="lensT">The case: <span class="zh">秋</span> <i>qiu</i>, “autumn” <small>Tap a part of the graph, then pick an insect.</small></h2>
+
+  <div class="glyphbox">
+    <div class="forms" role="group" aria-label="Choose a written form">
+      <button class="chip" data-form="A" aria-pressed="true">Insect</button>
+      <button class="chip" data-form="B" aria-pressed="false">Insect + 火</button>
+      <button class="chip" data-form="C" aria-pressed="false">Shell + 火</button>
+    </div>
+    <div class="plate" id="plate"><svg id="glyph" viewBox="0 0 240 300" role="group" aria-label="Oracle-bone form of 秋"></svg></div>
+    <p class="src" id="formSrc"></p>
+  </div>
+
+  <div class="panel">
+    <div class="parts" role="group" aria-label="Choose a part" id="partBtns"></div>
+    <div>
+      <div class="ptitle" id="pT"></div>
+      <p class="pdesc" id="pD"></p>
+    </div>
+    <div class="insects" role="group" aria-label="Choose a proposed insect" id="insBtns"></div>
+    <div class="fitgrid">
+      <div class="fit"><span class="k" id="fitK">How this part fits</span><span id="fitV"></span></div>
+      <div class="fit"><span class="k">When it is noticeable</span><span id="seaV"></span></div>
+      <div class="fit wide"><span class="k">Proposed by</span><span id="whoV"></span></div>
+    </div>
+  </div>
+
+  <div class="verdict">
+    <div class="arrow">Any of the four →</div>
+    <p>To name a season, an insect must be <b>noticeable then and unremarked otherwise</b> — its song, swarm or crop damage. In a land of hot summers and cold winters that belongs to the warm months. So the sign points to a <b>warmer autumn</b> than Anyang sees today. The uncertainty about the insect bounds the reading; it does not weaken it.</p>
+  </div>
+</section>
+
+<style>
+.ev{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:start;margin-bottom:6px}
+.ev:last-child{margin-bottom:0}
+.dot{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:13px;color:var(--bg);margin-top:2px}
+.ev p{margin:0;font-size:14.5px;line-height:1.38}
+.ev b{display:block;font-size:15px}
+.note{font-size:14px!important;color:var(--soft);font-style:italic;margin-top:6px!important}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.two div{background:var(--bg);border-radius:6px;padding:6px 9px;font-size:13.5px;line-height:1.35;border:1px solid var(--line)}
+.two b{display:block;font-size:15px}
+</style>
+<section class="col" aria-label="Evidence and contribution">
+  <div class="card">
+    <h2>Cross-checking</h2>
+    <div class="ev"><span class="dot" style="background:var(--sage)">Nat.</span><p><b>Natural record</b>Anyang about 2 °C warmer on yearly average; elephants and large turtles present (Chu, 1973).</p></div>
+    <div class="ev"><span class="dot" style="background:var(--soft)">Text</span><p><b>Written record</b>Sharp drought–rain swings (Ding et al., 2026); Chinese locust outbreaks follow warm, drought-prone conditions (Yu et al., 2009; Zhang et al., 2009).</p></div>
+    <p class="note">With the sign, three kinds of trace: not mutual “proof”, but each limits how the others can be read.</p>
+  </div>
+  <div class="card">
+    <h2>Information as thing</h2>
+    <p>Buckland (1991) separates what a text asserts from objects informative through their form. An oracle-bone graph is informative twice: as <b>message</b> and as <b>thing</b>.</p>
+    <p><b>Unintended:</b> the scribe named a season, not the weather — not shaped to persuade. <b>Situational:</b> informative within a known site and time, beside other records.</p>
+  </div>
+  <div class="card">
+    <h2>Contribution &amp; limits</h2>
+    <p>What counts as a source. Limits: one character, an interpretive reading — but the steps extend to other graphs drawn from nature.</p>
+  </div>
+</section>
+</div>
+
+<style>
+.foot{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;font-size:11px;line-height:1.3;color:var(--soft);border-top:1px solid var(--line);padding-top:8px}
+.foot b{color:var(--ink)}
+.foot p{margin:0}
+</style>
+<footer class="foot">
+  <p><b>References.</b> Buckland, M. K. (1991). Information as thing. <i>Journal of the American Society for Information Science</i>, 42(5). · Chu, K. (1973). Climatic fluctuations during the last 5000 years in China. <i>Scientia Sinica</i>, 16. · Ding, K., et al. (2026). <i>Science Advances</i>, 12(10), eaeb1598. · Keightley, D. N. (1978). <i>Sources of Shang History</i>. · Liu, K., et al. (2021). <i>Radiocarbon</i>, 63(1). · Wang, E. (2015). Shi qiu [Interpreting “qiu”]; Wang, E. (2017). Shi qiu buzheng [Further evidence]. Fudan University Center for Research on Chinese Excavated Classics and Paleography. · Yu, G., et al. (2009). <i>Journal of Geophysical Research: Atmospheres</i>, 114. · Zhang, Z., et al. (2009). <i>Proceedings of the Royal Society B</i>, 276. · Zhou, C. (2001). <i>Bulletin of the National Institute for Compilation and Translation</i>, 30.</p>
+  <p><b>About the glyphs.</b> Drawings are schematic redrawings of three attested form types, made for this poster — not tracings of rubbings. Catalog numbers name inscriptions where each type occurs: Heji = <span class="zh">《甲骨文合集》</span> (Collection of Oracle-Bone Inscriptions, 1978–1983); Tunnan = <span class="zh">《小屯南地甲骨》</span> (Oracle Bones from South of Xiaotun, 1980–1983). A generative artificial intelligence assistant (Anthropic Claude) helped build this page.</p>
+</footer>
+
+</main>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="gA">
+      <path d="M108 78 L94 46 L66 36 M130 76 L146 44 L174 36"/>
+      <ellipse cx="119" cy="92" rx="20" ry="15"/>
+      <ellipse cx="120" cy="172" rx="36" ry="64"/><path d="M120 110 V234 M90 140 L150 176 M90 176 L150 140 M92 206 L148 206"/>
+      <path d="M86 134 L58 120 L46 136 M84 172 L52 172 L42 190 M154 134 L182 120 L194 136 M156 172 L188 172 L198 190 M96 222 L70 250 L80 276 M144 222 L170 250 L160 276"/>
+    </g>
+  </defs>
+</svg>
+
+<script>
+{
+const P={
+ antennae:{zh:'觸角',name:'Antennae',d:'Two long strokes rising from the head, often bent at an angle. The bend may be a scribe fitting a long feeler into a square writing space (Wang, 2015).',
+  shapes:{A:'M108 78 L94 46 L66 36 M130 76 L146 44 L174 36',C:'M106 76 L96 48 L74 40 M134 76 L144 48 L166 40'},lx:{A:[150,30],C:[150,34]}},
+ head:{zh:'頭',name:'Head',d:'A small rounded head, sometimes with an eye mark. In the shell-like form it resembles a turtle’s head — one reason early readers took the graph for 龜 “turtle”.',
+  shapes:{A:'ELL 119 92 20 15',C:'ELL 120 90 18 14'},lx:{A:[146,96],C:[146,94]}},
+ body:{zh:'身／翅',name:'Body and wings',d:'An oval or shell-like body crossed by lines: wings, hard wing cases, or body segments. This lattice made Tang Lan read the graph as a horned turtle; it was later linked to the Shuowen form 龝.',
+  shapes:{A:'ELL 120 172 36 64|M120 110 V234 M90 140 L150 176 M90 176 L150 140 M92 206 L148 206',C:'M120 106 C170 106 170 214 120 214 C70 214 70 106 120 106 Z|M120 106 V214 M78 140 H162 M78 180 H162'},lx:{A:[160,240],C:[166,226]}},
+ legs:{zh:'足',name:'Legs',d:'Short strokes to both sides, in some forms with a large bent hind leg. Leg shape is one of the main points of dispute between the proposed insects.',
+  shapes:{A:'M86 134 L58 120 L46 136 M84 172 L52 172 L42 190 M154 134 L182 120 L194 136 M156 172 L188 172 L198 190 M96 222 L70 250 L80 276 M144 222 L170 250 L160 276',C:'M80 128 L54 118 M80 194 L54 206 M160 128 L186 118 M160 194 L186 206'},lx:{A:[12,112],C:[10,110]}},
+ fire:{zh:'火',name:'Fire (later forms)',d:'Some forms add 火 “fire” beneath the insect. Proposed readings: burning fields after harvest to kill insects and their eggs, fire used against locusts, or ripe grain “like fire”. The insect stays the core of the graph either way.',
+  shapes:{F:'M64 252 Q120 292 176 252|M76 256 L66 220 M120 268 V222 M164 256 L174 220'},lx:{F:[184,250]}}
+};
+const FORMS={
+ A:{parts:['antennae','head','body','legs'],src:'Insect alone. Attested in Heji 11540 (dictionary note: “like a cricket”) and Heji 33233, among others.'},
+ B:{parts:['antennae','head','body','legs','fire'],src:'Insect with 火 below. Attested in Heji 32854 (dictionary note: “with fire”).',t:'translate(30 2) scale(.75)'},
+ C:{parts:['antennae','head','body','legs','fire'],src:'Shell-like body with 火, the type early readers took for 龜 “turtle”. Example: Tunnan 751, read as a variant of 秋 (Wang, 2017).',t:'translate(22 4) scale(.82)'}
+};
+const I={
+ cricket:{n:'Cricket',zh:'蟋蟀',who:'Guo Moruo 郭沫若; best supported in written sources',
+  sea:'Its autumn song has long been noted in Chinese writing as an audible sign that the season is turning (Zhou, 2001).',
+  fit:{antennae:'Long, thread-like antennae — a good fit.',head:'Rounded head — fits.',body:'Veined forewings; males sing by rubbing them together.',legs:'Large jumping hind legs. Wang (2015) objects that the legs drawn do not match.',fire:'Fire is read independently of the insect here.'}},
+ locust:{n:'Locust',zh:'蝗／螽',who:'Guo Ruoyu 郭若愚 (read as 螽); Wen Shaofeng and others',
+  sea:'Late-summer and autumn swarms and crop damage; outbreaks follow warm, drought-prone conditions (Yu et al., 2009; Zhang et al., 2009).',
+  fit:{antennae:'Short antennae — Wang (2015, 2017) uses this against the locust reading.',head:'Blunt head — fits loosely.',body:'Long folded wings — fits.',legs:'Large jumping hind legs — fits.',fire:'Read as fire used to drive off locusts and protect the harvest.'}},
+ cicada:{n:'Cicada',zh:'蟬',who:'Ye Yusen 葉玉森, who read the graph as 夏 “summer”',
+  sea:'Loud song in the hottest months — strong enough that one scholar took the graph to mean summer.',
+  fit:{antennae:'Very short, bristle-like antennae — a weak fit.',head:'Broad head with wide-set eyes — fits loosely.',body:'Large clear wings — fits.',legs:'No jumping legs — neutral.',fire:'Fire is read independently of the insect here.'}},
+ beetle:{n:'Longhorn beetle',zh:'天牛',who:'Wang Entian 王恩田 (2015)',
+  sea:'Adults are active, flying and feeding, in the warm months.',
+  fit:{antennae:'Antennae often longer than the body — Wang’s main argument; bent strokes keep the graph square.',head:'Small head — fits.',body:'Hard wing cases explain the shell-like, turtle-looking body.',legs:'Short legs, like a turtle’s — fits the shell-like form.',fire:'Fire is read independently of the insect here.'}}
+};
+let form='A',part='antennae',ins='cricket';
+const $=id=>document.getElementById(id);
+const shp=s=>s.split('|').map(x=>x.startsWith('ELL')?(([,cx,cy,rx,ry])=>`<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}"/>`)(x.split(' ')):`<path d="${x}"/>`).join('');
+function drawGlyph(){
+ const f=FORMS[form],key=form==='A'?'A':(form==='B'?'A':'C');
+ let ins='',fire='';
+ for(const p of f.parts){
+  const sk=p==='fire'?'F':key,g=P[p],s=g.shapes[sk],[lx,ly]=g.lx[sk];
+  const eye=p==='head'?`<circle class="eye" cx="${key==='A'?111:113}" cy="${key==='A'?90:88}" r="3.5"/>`:'';
+  const html=`<g class="part${p===part?' on':''}" data-p="${p}" tabindex="0" role="button" aria-label="${g.name}" aria-pressed="${p===part}"><g class="hit">${shp(s).replace(/<(path|ellipse)/g,'<$1 class="hit"')}</g>${shp(s)}${eye}<text class="lbl" x="${lx}" y="${ly}">${g.name}</text></g>`;
+  if(p==='fire')fire=html;else ins+=html;
+ }
+ $('glyph').innerHTML=(f.t?`<g transform="${f.t}">${ins}</g>`:ins)+fire;
+ $('plate').classList.toggle('sel',!!part);
+ $('formSrc').textContent=f.src;
+ document.querySelectorAll('[data-form]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.form===form));
+}
+function drawPanel(){
+ const f=FORMS[form];
+ if(!f.parts.includes(part))part='antennae';
+ $('partBtns').innerHTML=f.parts.map(p=>`<button class="chip" data-part="${p}" aria-pressed="${p===part}"><span class="zh">${P[p].zh}</span> ${P[p].name}</button>`).join('');
+ $('pT').innerHTML=`<span class="zh">${P[part].zh}</span>${P[part].name}`;
+ $('pD').textContent=P[part].d;
+ $('insBtns').innerHTML=Object.entries(I).map(([k,v])=>`<button class="ins-b" data-ins="${k}" aria-pressed="${k===ins}"><b><span class="zh">${v.zh}</span><br>${v.n}</b></button>`).join('');
+ $('fitK').textContent=`${P[part].name} if it is a ${I[ins].n.toLowerCase()}`;
+ $('fitV').textContent=I[ins].fit[part];
+ $('seaV').textContent=I[ins].sea;
+ $('whoV').textContent=I[ins].who;
+}
+function render(){drawGlyph();drawPanel()}
+document.addEventListener('click',e=>{
+ const t=e.target.closest('[data-form],[data-part],[data-p],[data-ins]');if(!t)return;
+ if(t.dataset.form)form=t.dataset.form;
+ if(t.dataset.part)part=t.dataset.part;
+ if(t.dataset.p)part=t.dataset.p;
+ if(t.dataset.ins)ins=t.dataset.ins;
+ render();
+});
+document.addEventListener('keydown',e=>{
+ const t=e.target.closest&&e.target.closest('[data-p]');
+ if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();part=t.dataset.p;render();const n=document.querySelector(`[data-p="${part}"]`);n&&n.focus();}
+});
+/* message vs sign */
+const RO={msg:'<b>Message:</b> what the text says — a question about rain. Counting such texts is how climate has been studied so far (Ding et al., 2026).',
+ sign:'<b>Sign:</b> how the word for autumn is built — a picture of an insect. This layer says nothing in words, yet carries a trace of the world the scribe lived in.'};
+function layer(m){$('bMsg').setAttribute('aria-pressed',m==='msg');$('bSign').setAttribute('aria-pressed',m==='sign');$('iR').classList.toggle('on',m==='msg');$('iQ').classList.toggle('on',m==='sign');$('readout').innerHTML=RO[m]}
+$('bMsg').onclick=()=>layer('msg');$('bSign').onclick=()=>layer('sign');
+/* fit 16:9 canvas to screen */
+const st=$('stage'),fitEl=$('fit');
+function fit(){
+ const w=innerWidth,h=innerHeight;
+ if(w<900){st.style.transform='';st.classList.add('flow');fitEl.style.height='';return}
+ st.classList.remove('flow');
+ const s=Math.min(w/1600,h/900);st.style.transform=`scale(${s})`;fitEl.style.height=(900*s)+'px';
+}
+addEventListener('resize',fit);
+layer('msg');render();fit();
+}
+</script>
+<style>
+.stage.flow{width:100%;height:auto;padding:16px}
+.stage.flow .top,.stage.flow .cols,.stage.flow .lens,.stage.flow .foot,.stage.flow .fitgrid,.stage.flow .insects{grid-template-columns:1fr 1fr}.stage.flow .x,.stage.flow .two{grid-template-columns:minmax(0,1fr)}
+.stage.flow .top h1{font-size:28px}.stage.flow .conf{text-align:left}
+.stage.flow .plate{min-height:320px}
+.stage.flow .verdict{grid-template-columns:1fr}
+</style>
+</body>
+</html>
